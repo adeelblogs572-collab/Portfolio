@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adeel | Full-Stack Developer & AI Automation Expert</title>
+    <meta name="description"
+        content="Full-stack developer specializing in AI automation, custom bots, lead scraper tools, Chrome extensions, and modern web development. Building intelligent solutions that drive results.">
+
+    <!-- Google Fonts - Optimized loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Styling -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="app.js" as="script">
+
+</head>
+
+<body>
+    <!-- Premium Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="preloader-text">ADEEL<span class="logo-dot">.</span></div>
+            <div class="preloader-counter text-gradient">0%</div>
+            <div class="preloader-bar-wrap">
+                <div class="preloader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Magnetic Custom Cursor -->
+    <div class="cursor-glow"></div>
+    <div class="cursor-dot"></div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo"><span class="logo-text">ADEEL</span><span class="logo-dot">.</span></a>
+            <nav class="nav">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#expertise" class="nav-link">Expertise</a>
+                <a href="#portfolio" class="nav-link">Featured Work</a>
+                <a href="contact.html" class="btn btn-primary nav-cta">Book A Strategy Call</a>
+                <button id="theme-toggle" class="btn-icon" aria-label="Toggle Light/Dark Theme">
+                    <span class="icon-sun">☀️</span>
+                    <span class="icon-moon">🌙</span>
+                </button>
+            </nav>
+            <button class="hamburger" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero glass-section" id="home">
+            <div class="hero-bg"></div>
+            <div class="container hero-content text-center">
+                <div class="badge fade-up">Full-Stack Developer & AI Automation Expert</div>
+                <h1 class="hero-title fade-up delay-1">Building Intelligent Solutions.<br><span
+                        class="gradient-text">Automating the Future.</span></h1>
+                <p class="hero-subtitle fade-up delay-2">
+                    I create powerful automation tools, AI agents, custom Chrome extensions, and modern web applications. 
+                    With 5+ years of experience, I turn complex problems into elegant, automated solutions that save time and drive results.
+                </p>
+                <div class="hero-actions fade-up delay-3">
+                    <a href="contact.html" class="btn btn-primary btn-glow">Discuss Your Growth Plan</a>
+                    <a href="#expertise" class="btn btn-secondary">Explore My Approach</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats" id="stats">
+            <div class="container grid-4">
+                <div class="stat-card fade-up">
+                    <h3 class="stat-number">5+</h3>
+                    <p class="stat-label">Years of Experience</p>
+                </div>
+                <div class="stat-card fade-up delay-1">
+                    <h3 class="stat-number">$5M+</h3>
+                    <p class="stat-label">Value Generated</p>
+                </div>
+                <div class="stat-card fade-up delay-2">
+                    <h3 class="stat-number">80%</h3>
+                    <p class="stat-label">Time Saved via Automation</p>
+                </div>
+                <div class="stat-card fade-up delay-3">
+                    <h3 class="stat-number">100+</h3>
+                    <p class="stat-label">Automation Tools Built</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Continuous Marquee -->
+        <section class="marquee-section relative overflow-hidden py-10">
+            <div class="marquee-container">
+                <div class="marquee-track">
+                    <span class="marquee-item">AI Automation <span class="dot">✦</span></span>
+                    <span class="marquee-item">Custom Bots & Agents <span class="dot">✦</span></span>
+                    <span class="marquee-item">Lead Scraper Tools <span class="dot">✦</span></span>
+                    <span class="marquee-item">Chrome Extensions <span class="dot">✦</span></span>
+                    <span class="marquee-item">Web Development <span class="dot">✦</span></span>
+                    <!-- Duplicate for infinite loop -->
+                    <span class="marquee-item" aria-hidden="true">AI Automation <span class="dot">✦</span></span>
+                    <span class="marquee-item" aria-hidden="true">Custom Bots & Agents <span class="dot">✦</span></span>
+                    <span class="marquee-item" aria-hidden="true">Lead Scraper Tools <span class="dot">✦</span></span>
+                    <span class="marquee-item" aria-hidden="true">Chrome Extensions <span class="dot">✦</span></span>
+                    <span class="marquee-item" aria-hidden="true">Web Development <span class="dot">✦</span></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expertise Section -->
+        <section class="expertise glass-section" id="expertise">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2 class="section-title">Beyond Standard Development</h2>
+                    <p class="section-subtitle">Full-stack developer specializing in automation, AI solutions, and modern web development. I build intelligent systems that drive efficiency and growth.</p>
+                </div>
+
+                <div class="grid-3 mt-5">
+                    <div class="card fade-up">
+                        <div class="card-icon">🤖</div>
+                        <h3 class="card-title">AI Automation & Bots</h3>
+                        <p class="card-desc">Building intelligent automation tools, AI agents, and custom bots that streamline workflows and enhance productivity.</p>
+                    </div>
+                    <div class="card fade-up delay-1">
+                        <div class="card-icon">🔧</div>
+                        <h3 class="card-title">Custom Tools & Extensions</h3>
+                        <p class="card-desc">Developing powerful lead scraper tools, Chrome extensions, and specialized software solutions tailored to your needs.</p>
+                    </div>
+                    <div class="card fade-up delay-2">
+                        <div class="card-icon">💻</div>
+                        <h3 class="card-title">Modern Web Development</h3>
+                        <p class="card-desc">Creating responsive, high-performance websites and web applications with cutting-edge technologies and best practices.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <div class="about-wrapper">
+                    <div class="about-image-side fade-right">
+                        <div class="about-image-container">
+                            <div class="about-image-bg"></div>
+                            <img src="assets/about-adeel.jpg" alt="Adeel - Full-Stack Developer" class="about-image">
+                            <div class="about-stats-float">
+                                <div class="float-stat">
+                                    <span class="float-number">5+</span>
+                                    <span class="float-label">Years</span>
+                                </div>
+                                <div class="float-stat">
+                                    <span class="float-number">100+</span>
+                                    <span class="float-label">Projects</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-content-side fade-left">
+                        <div class="badge">About Me</div>
+                        <h2 class="section-title">Turning Ideas Into <span class="gradient-text">Intelligent Solutions</span></h2>
+                        
+                        <p class="about-text">
+                            Hi, I'm <strong>Adeel</strong> – a passionate full-stack developer and AI automation expert with over 5 years 
+                            of experience building solutions that matter. I specialize in creating intelligent automation systems, 
+                            custom tools, and modern web applications that solve real-world problems.
+                        </p>
+
+                        <p class="about-text">
+                            My journey started with a simple question: <em>"How can technology make life easier?"</em> 
+                            This curiosity led me to explore AI, automation, and software development. Today, I help businesses 
+                            save time, reduce costs, and scale efficiently through smart automation and custom solutions.
+                        </p>
+
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <div class="highlight-icon">🎯</div>
+                                <div class="highlight-content">
+                                    <h4>My Mission</h4>
+                                    <p>Build intelligent solutions that automate repetitive tasks and empower businesses to focus on what matters most.</p>
+                                </div>
+                            </div>
+
+                            <div class="highlight-item">
+                                <div class="highlight-icon">💡</div>
+                                <div class="highlight-content">
+                                    <h4>My Approach</h4>
+                                    <p>Clean code, clear communication, and continuous improvement. I believe in building relationships, not just software.</p>
+                                </div>
+                            </div>
+
+                            <div class="highlight-item">
+                                <div class="highlight-icon">🚀</div>
+                                <div class="highlight-content">
+                                    <h4>My Vision</h4>
+                                    <p>Create a future where AI and automation work seamlessly to enhance human productivity and creativity.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-skills">
+                            <h3 class="skills-title">Core Expertise</h3>
+                            <div class="skills-tags">
+                                <span class="skill-tag">AI & Machine Learning</span>
+                                <span class="skill-tag">Automation & Bots</span>
+                                <span class="skill-tag">Web Scraping</span>
+                                <span class="skill-tag">Chrome Extensions</span>
+                                <span class="skill-tag">Full-Stack Development</span>
+                                <span class="skill-tag">API Integration</span>
+                                <span class="skill-tag">React & Node.js</span>
+                                <span class="skill-tag">Python & JavaScript</span>
+                                <span class="skill-tag">Cloud & DevOps</span>
+                            </div>
+                        </div>
+
+                        <div class="about-cta">
+                            <a href="contact.html" class="btn btn-primary btn-glow">Let's Work Together</a>
+                            <a href="#portfolio" class="btn btn-secondary">View My Work</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eye-Catching Banner 1 - Tech Stack -->
+        <section class="tech-banner">
+            <div class="container">
+                <div class="banner-content text-center fade-up">
+                    <h2 class="banner-title">Powered by <span class="gradient-text">Cutting-Edge Technology</span></h2>
+                    <p class="banner-subtitle">Building with the best tools and frameworks to deliver excellence</p>
+                    <div class="tech-stack">
+                        <div class="tech-item fade-up delay-1">
+                            <div class="tech-icon">⚛️</div>
+                            <span>React</span>
+                        </div>
+                        <div class="tech-item fade-up delay-1">
+                            <div class="tech-icon">🟢</div>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="tech-item fade-up delay-1">
+                            <div class="tech-icon">🐍</div>
+                            <span>Python</span>
+                        </div>
+                        <div class="tech-item fade-up delay-2">
+                            <div class="tech-icon">🤖</div>
+                            <span>AI/ML</span>
+                        </div>
+                        <div class="tech-item fade-up delay-2">
+                            <div class="tech-icon">🗄️</div>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="tech-item fade-up delay-2">
+                            <div class="tech-icon">🔥</div>
+                            <span>Firebase</span>
+                        </div>
+                        <div class="tech-item fade-up delay-3">
+                            <div class="tech-icon">📦</div>
+                            <span>Docker</span>
+                        </div>
+                        <div class="tech-item fade-up delay-3">
+                            <div class="tech-icon">☁️</div>
+                            <span>AWS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section - Detailed -->
+        <section class="features-section glass-section" id="features">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2 class="section-title">Why Choose <span class="gradient-text">My Services</span></h2>
+                    <p class="section-subtitle">Comprehensive solutions tailored to your business needs</p>
+                </div>
+
+                <div class="features-grid mt-5">
+                    <!-- Feature 1 -->
+                    <div class="feature-card fade-up">
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon">⚡</div>
+                        </div>
+                        <h3 class="feature-title">Lightning Fast Development</h3>
+                        <p class="feature-desc">Rapid prototyping and deployment with agile methodology. Get your MVP ready in weeks, not months.</p>
+                        <ul class="feature-list">
+                            <li>✓ Quick turnaround time</li>
+                            <li>✓ Iterative development</li>
+                            <li>✓ Regular updates</li>
+                        </ul>
+                    </div>
+
+                    <!-- Feature 2 -->
+                    <div class="feature-card fade-up delay-1">
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon">🔒</div>
+                        </div>
+                        <h3 class="feature-title">Enterprise-Grade Security</h3>
+                        <p class="feature-desc">Bank-level security implementation with encryption, authentication, and data protection best practices.</p>
+                        <ul class="feature-list">
+                            <li>✓ End-to-end encryption</li>
+                            <li>✓ Secure authentication</li>
+                            <li>✓ GDPR compliant</li>
+                        </ul>
+                    </div>
+
+                    <!-- Feature 3 -->
+                    <div class="feature-card fade-up delay-2">
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon">📈</div>
+                        </div>
+                        <h3 class="feature-title">Scalable Architecture</h3>
+                        <p class="feature-desc">Built to grow with your business. Handle thousands of users and millions of requests effortlessly.</p>
+                        <ul class="feature-list">
+                            <li>✓ Cloud infrastructure</li>
+                            <li>✓ Auto-scaling</li>
+                            <li>✓ Load balancing</li>
+                        </ul>
+                    </div>
+
+                    <!-- Feature 4 -->
+                    <div class="feature-card fade-up">
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon">🎨</div>
+                        </div>
+                        <h3 class="feature-title">Beautiful UI/UX Design</h3>
+                        <p class="feature-desc">Pixel-perfect interfaces with smooth animations and intuitive user experiences that users love.</p>
+                        <ul class="feature-list">
+                            <li>✓ Modern design</li>
+                            <li>✓ Responsive layouts</li>
+                            <li>✓ Smooth animations</li>
+                        </ul>
+                    </div>
+
+                    <!-- Feature 5 -->
+                    <div class="feature-card fade-up delay-1">
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon">🔄</div>
+                        </div>
+                        <h3 class="feature-title">Continuous Support</h3>
+                        <p class="feature-desc">Post-launch maintenance, updates, and support. I'm here for the long haul, ensuring everything runs smoothly.</p>
+                        <ul class="feature-list">
+                            <li>✓ 24/7 monitoring</li>
+                            <li>✓ Regular updates</li>
+                            <li>✓ Bug fixes</li>
+                        </ul>
+                    </div>
+
+                    <!-- Feature 6 -->
+                    <div class="feature-card fade-up delay-2">
+                        <div class="feature-icon-wrapper">
+                            <div class="feature-icon">💰</div>
+                        </div>
+                        <h3 class="feature-title">Cost-Effective Solutions</h3>
+                        <p class="feature-desc">Maximum value for your investment. Quality work at competitive rates with transparent pricing.</p>
+                        <ul class="feature-list">
+                            <li>✓ Transparent pricing</li>
+                            <li>✓ No hidden costs</li>
+                            <li>✓ Flexible packages</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="services" id="approach">
+            <div class="container">
+                <div class="flex-layout align-center">
+                    <div class="content-side fade-right">
+                        <h2 class="section-title">Your Technical Partner for Innovation.</h2>
+                        <p class="text-gray mb-4">
+                            I don't just write code—I build solutions that solve real problems. From intelligent automation 
+                            to custom tools and modern web applications, I deliver scalable, efficient systems that transform 
+                            how businesses operate.
+                        </p>
+                        <ul class="check-list">
+                            <li>AI Agents & Intelligent Automation Systems</li>
+                            <li>Custom Lead Scraper & Data Extraction Tools</li>
+                            <li>Chrome Extensions & Browser Automation</li>
+                            <li>Modern Web Applications & Software Development</li>
+                        </ul>
+                    </div>
+                    <div class="visual-side fade-left">
+                        <div class="glass-orb"></div>
+                        <div class="dashboard-mockup glass-card">
+                            <div class="mockup-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="mockup-body">
+                                <div class="chart-line"></div>
+                                <div class="chart-bars">
+                                    <div class="bar h-40"></div>
+                                    <div class="bar h-60"></div>
+                                    <div class="bar h-50"></div>
+                                    <div class="bar h-90"></div>
+                                    <div class="bar h-100"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio / Featured Work -->
+        <section class="portfolio glass-section" id="portfolio">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                    <p class="section-subtitle">Real solutions. Intelligent automation. Measurable impact.
+                    </p>
+                </div>
+
+                <div class="grid-3 mt-5">
+                    <!-- Project 1 - AI Automation Bot -->
+                    <div class="project-card fade-up">
+                        <div class="project-img-wrapper">
+                            <div class="project-overlay">
+                                <a href="project-1.html" class="btn btn-primary">View Case Study</a>
+                            </div>
+                            <img src="assets/portfolio_1_1772307186484.png" alt="AI Automation Bot"
+                                class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta text-gray">AI Automation</div>
+                            <h3 class="project-title">Intelligent Business Bot</h3>
+                            <p class="project-desc text-gray">Custom AI agent that automated customer support, reducing 
+                                response time by 85% and handling 10k+ queries monthly.</p>
+                            <div class="project-tags">
+                                <span>AI Agent</span>
+                                <span>Automation</span>
+                                <span>NLP</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 - Lead Scraper Tool -->
+                    <div class="project-card fade-up delay-1">
+                        <div class="project-img-wrapper">
+                            <div class="project-overlay">
+                                <a href="project-2.html" class="btn btn-primary">View Case Study</a>
+                            </div>
+                            <img src="assets/portfolio_2_1772307201696.png" alt="Lead Scraper Tool"
+                                class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta text-gray">Data Extraction</div>
+                            <h3 class="project-title">Advanced Lead Scraper</h3>
+                            <p class="project-desc text-gray">Powerful scraping tool that extracts and validates leads 
+                                from multiple sources, generating 5000+ qualified leads daily.</p>
+                            <div class="project-tags">
+                                <span>Scraper</span>
+                                <span>Python</span>
+                                <span>Automation</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 - Chrome Extension -->
+                    <div class="project-card fade-up delay-2">
+                        <div class="project-img-wrapper">
+                            <div class="project-overlay">
+                                <a href="project-3.html" class="btn btn-primary">View Case Study</a>
+                            </div>
+                            <img src="assets/portfolio_3_1772307219676.png" alt="Chrome Extension"
+                                class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta text-gray">Browser Extension</div>
+                            <h3 class="project-title">Productivity Chrome Extension</h3>
+                            <p class="project-desc text-gray">Feature-rich extension with 50k+ active users, boosting 
+                                productivity with smart automation and real-time insights.</p>
+                            <div class="project-tags">
+                                <span>Chrome</span>
+                                <span>JavaScript</span>
+                                <span>UI/UX</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 - Web Application -->
+                    <div class="project-card fade-up">
+                        <div class="project-img-wrapper">
+                            <div class="project-overlay">
+                                <a href="project-4.html" class="btn btn-primary">View Case Study</a>
+                            </div>
+                            <img src="assets/portfolio_4_1772307236160.png" alt="SaaS Platform" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta text-gray">SaaS Platform</div>
+                            <h3 class="project-title">Modern SaaS Application</h3>
+                            <p class="project-desc text-gray">Full-stack web application serving 10k+ users with real-time 
+                                analytics, payment integration, and scalable architecture.</p>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 - Workflow Automation -->
+                    <div class="project-card fade-up delay-1">
+                        <div class="project-img-wrapper">
+                            <div class="project-overlay">
+                                <a href="project-5.html" class="btn btn-primary">View Case Study</a>
+                            </div>
+                            <img src="assets/portfolio_5_1772307302547.png" alt="Workflow Automation" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta text-gray">Business Automation</div>
+                            <h3 class="project-title">Complete Workflow System</h3>
+                            <p class="project-desc text-gray">End-to-end automation solution that streamlined operations, 
+                                reducing manual work by 75% and saving 200+ hours monthly.</p>
+                            <div class="project-tags">
+                                <span>Automation</span>
+                                <span>APIs</span>
+                                <span>Integration</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 - Custom Software -->
+                    <div class="project-card fade-up delay-2">
+                        <div class="project-img-wrapper">
+                            <div class="project-overlay">
+                                <a href="project-6.html" class="btn btn-primary">View Case Study</a>
+                            </div>
+                            <img src="assets/portfolio_6_1772307449774.png" alt="Custom Software" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta text-gray">Software Development</div>
+                            <h3 class="project-title">Enterprise Software Solution</h3>
+                            <p class="project-desc text-gray">Tailored software system with advanced features, handling 
+                                complex business logic and improving efficiency by 60%.</p>
+                            <div class="project-tags">
+                                <span>Full-Stack</span>
+                                <span>Custom</span>
+                                <span>Enterprise</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials glass-section" id="testimonials">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2 class="section-title">Client <span class="gradient-text">Success</span></h2>
+                    <p class="section-subtitle">What serious business owners say about the outcomes we achieve.</p>
+                </div>
+
+                <div class="grid-3 mt-5">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card fade-up">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"The AI automation bot Adeel built transformed our customer service. 
+                            Response times dropped from hours to seconds, and customer satisfaction jumped to 95%. This 
+                            was a game-changer for our business."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=150&h=150"
+                                alt="James Carter" class="author-avatar-img">
+                            <div class="author-info">
+                                <h4 class="author-name">James Carter</h4>
+                                <p class="author-role text-gray">CEO, TechStart Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card fade-up delay-1">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"The lead scraper tool is phenomenal. We went from manually finding 
+                            50 leads per day to automatically generating 5000+ qualified leads. ROI was positive within 
+                            the first week. Absolutely incredible work."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=150&h=150"
+                                alt="Sarah Jenkins" class="author-avatar-img">
+                            <div class="author-info">
+                                <h4 class="author-name">Sarah Jenkins</h4>
+                                <p class="author-role text-gray">Founder, Growth Marketing Co</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card fade-up delay-2">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"Our Chrome extension hit 50k users in 6 months thanks to Adeel's 
+                            clean code and intuitive design. He doesn't just build features—he builds products people 
+                            love. Highly recommend!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=150&h=150"
+                                alt="Michael Chang" class="author-avatar-img">
+                            <div class="author-info">
+                                <h4 class="author-name">Michael Chang</h4>
+                                <p class="author-role text-gray">CTO, ProductivityHub</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eye-Catching Banner 2 - Process Steps -->
+        <section class="process-banner">
+            <div class="container">
+                <div class="section-header text-center fade-up">
+                    <h2 class="section-title">How I <span class="gradient-text">Work</span></h2>
+                    <p class="section-subtitle">A streamlined process from idea to deployment</p>
+                </div>
+                
+                <div class="process-timeline mt-5">
+                    <div class="process-step fade-up">
+                        <div class="step-number">01</div>
+                        <div class="step-content">
+                            <div class="step-icon">💬</div>
+                            <h3 class="step-title">Discovery & Planning</h3>
+                            <p class="step-desc">We discuss your goals, requirements, and create a detailed project roadmap.</p>
+                        </div>
+                        <div class="step-connector"></div>
+                    </div>
+
+                    <div class="process-step fade-up delay-1">
+                        <div class="step-number">02</div>
+                        <div class="step-content">
+                            <div class="step-icon">🎨</div>
+                            <h3 class="step-title">Design & Architecture</h3>
+                            <p class="step-desc">Creating wireframes, designs, and technical architecture for your solution.</p>
+                        </div>
+                        <div class="step-connector"></div>
+                    </div>
+
+                    <div class="process-step fade-up delay-2">
+                        <div class="step-number">03</div>
+                        <div class="step-content">
+                            <div class="step-icon">⚙️</div>
+                            <h3 class="step-title">Development & Testing</h3>
+                            <p class="step-desc">Building your solution with clean code, regular updates, and thorough testing.</p>
+                        </div>
+                        <div class="step-connector"></div>
+                    </div>
+
+                    <div class="process-step fade-up delay-3">
+                        <div class="step-number">04</div>
+                        <div class="step-content">
+                            <div class="step-icon">🚀</div>
+                            <h3 class="step-title">Launch & Support</h3>
+                            <p class="step-desc">Deploying to production and providing ongoing maintenance and support.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta glass-section text-center" id="contact">
+            <div class="container" style="padding: 6rem 0; border-top: 1px solid var(--surface-border);">
+                <h2 class="section-title fade-up">Ready to Automate & Scale?</h2>
+                <p class="section-subtitle fade-up delay-1">Let's build intelligent solutions that save time, reduce costs, 
+                    and drive real results for your business.</p>
+                <a href="contact.html" class="btn btn-primary btn-glow btn-large mt-4 fade-up delay-2">Start Your Project</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container flex-between">
+            <div class="footer-logo"><span class="logo-text">ADEEL</span><span class="logo-dot">.</span></div>
+            <p class="copyright">&copy; 2026 Adeel - Full-Stack Developer & AI Automation Expert. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- GSAP for Advanced Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+
+    <!-- Scripts -->
+    <script src="app.js" defer></script>
+
+</body>
+
+</html>

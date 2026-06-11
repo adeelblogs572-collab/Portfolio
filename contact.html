@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Book A Strategy Call</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-hero {
+            padding-top: 150px;
+            padding-bottom: 50px;
+            text-align: center;
+        }
+
+        .contact-title {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+        }
+
+        .contact-content {
+            max-width: 600px;
+            margin: 0 auto;
+            padding-bottom: 100px;
+        }
+
+        .contact-form {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--surface-border);
+            border-radius: 24px;
+            padding: 3rem;
+            text-align: left;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid var(--surface-border);
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            transition: var(--transition-fast);
+        }
+
+        [data-theme="light"] .form-control {
+            background: #FFFFFF;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 15px rgba(0, 240, 255, 0.1);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .contact-info-cards {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .info-card {
+            padding: 2rem;
+            border-radius: 16px;
+            text-align: center;
+            border: 1px solid var(--surface-border);
+            background: rgba(255, 255, 255, 0.01);
+        }
+
+        .info-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--accent-primary);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="preloader-text">ADEEL<span class="logo-dot">.</span></div>
+            <div class="preloader-counter text-gradient">0%</div>
+            <div class="preloader-bar-wrap">
+                <div class="preloader-bar"></div>
+            </div>
+        </div>
+    </div>
+    <div class="cursor-glow"></div>
+    <div class="cursor-dot"></div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo"><span class="logo-text">ADEEL</span><span class="logo-dot">.</span></a>
+            <nav class="nav">
+                <a href="index.html#expertise" class="nav-link">Expertise</a>
+                <a href="index.html#portfolio" class="nav-link">Featured Work</a>
+                <a href="contact.html" class="btn btn-primary nav-cta">Book A Strategy Call</a>
+                <button id="theme-toggle" class="btn-icon"><span class="icon-sun">☀️</span><span
+                        class="icon-moon">🌙</span></button>
+            </nav>
+            <button class="hamburger" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="contact-hero fade-up">
+                <div class="badge">Let's Talk Scale</div>
+                <h1 class="contact-title gradient-text">Book Your Strategy Call</h1>
+                <p class="text-gray" style="font-size: 1.2rem; max-width: 600px; margin: 1rem auto 3rem auto;">Ready to
+                    optimize your eCommerce infrastructure for serious revenue growth? Fill out the brief form below to
+                    see if we are a good fit.</p>
+            </section>
+
+            <section class="contact-content fade-up delay-1">
+                <div class="contact-info-cards">
+                    <div class="info-card">
+                        <div class="info-icon">✉️</div>
+                        <h3>Email Direct</h3>
+                        <p class="text-gray mt-2">contact@adeel.example.com</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📅</div>
+                        <h3>Response Time</h3>
+                        <p class="text-gray mt-2">Within 24 Business Hours</p>
+                    </div>
+                </div>
+
+                <div class="contact-form glass-card">
+                    <form action="#" method="POST"
+                        onsubmit="event.preventDefault(); alert('Form submitted successfully!');">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Business Email</label>
+                            <input type="email" id="email" class="form-control" placeholder="john@brand.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="store" class="form-label">Current Store URL (Optional)</label>
+                            <input type="url" id="store" class="form-control" placeholder="https://">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">What are your scaling goals?</label>
+                            <textarea id="message" class="form-control"
+                                placeholder="Tell me about your current bottlenecks..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-glow"
+                            style="width: 100%; justify-content: center; font-size: 1.1rem; padding: 1rem;">Apply for
+                            Strategy Session</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container flex-between">
+            <div class="footer-logo"><span class="logo-text">ADEEL</span><span class="logo-dot">.</span></div>
+            <p class="copyright">&copy; 2026 Adeel - Strategic Shopify Growth Expert. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
